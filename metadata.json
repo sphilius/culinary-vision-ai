@@ -1,0 +1,5 @@
+{
+  "name": "Culinary Vision AI",
+  "description": "Snap a photo of your fridge, and this smart culinary assistant will identify ingredients and suggest delicious recipes. Features include dietary filters, step-by-step cooking guides with read-aloud functionality, and a one-click shopping list for missing items.",
+  "requestFramePermissions": []
+}
